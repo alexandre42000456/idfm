@@ -1,38 +1,8 @@
 {
-  "lastCheck": "2026-11-30T09:00:50.262630Z",
+  "lastCheck": "2026-11-30T22:05:31.736351Z",
   "hasNewDisruptions": false,
   "disruptionCount": 7,
   "disruptions": [
-    {
-      "id": "b227b50a-eeef-4534-ba1e-6e2045c2aae0",
-      "severity": "bloquante",
-      "status": "future",
-      "cause": "travaux",
-      "application_periods": [
-        {
-          "begin": "20270113T220000",
-          "end": "20270114T043000"
-        }
-      ],
-      "messages": [
-        {
-          "text": "Métro 12 : Travaux - Trafic interrompu",
-          "channel": "notification"
-        },
-        {
-          "text": "Trafic interrompu",
-          "channel": "cbiv"
-        },
-        {
-          "text": "<p>Le 13 janvier à partir de 22:00, le trafic sera interrompu sur toute la ligne en raison de travaux.</p>",
-          "channel": "moteur"
-        },
-        {
-          "text": "Métro 12 : Travaux - Trafic interrompu",
-          "channel": "titre"
-        }
-      ]
-    },
     {
       "id": "649e73ca-e517-49d3-ae6c-624035904fb3",
       "severity": "bloquante",
@@ -89,36 +59,6 @@
         },
         {
           "text": "<p>Le 10 janvier à partir de 22:00, le trafic sera interrompu sur toute la ligne en raison de travaux.</p>",
-          "channel": "moteur"
-        }
-      ]
-    },
-    {
-      "id": "ddf4a876-9711-4d46-93e9-c6c728e1d1ca",
-      "severity": "bloquante",
-      "status": "future",
-      "cause": "travaux",
-      "application_periods": [
-        {
-          "begin": "20270103T220000",
-          "end": "20270104T043000"
-        }
-      ],
-      "messages": [
-        {
-          "text": "Métro 12 : Travaux - Trafic interrompu",
-          "channel": "titre"
-        },
-        {
-          "text": "Trafic interrompu",
-          "channel": "cbiv"
-        },
-        {
-          "text": "Métro 12 : Travaux - Trafic interrompu",
-          "channel": "notification"
-        },
-        {
-          "text": "<p>Le 3 janvier à partir de 22:00, le trafic sera interrompu sur toute la ligne en raison de travaux.</p>",
           "channel": "moteur"
         }
       ]
@@ -184,6 +124,36 @@
       ]
     },
     {
+      "id": "b227b50a-eeef-4534-ba1e-6e2045c2aae0",
+      "severity": "bloquante",
+      "status": "future",
+      "cause": "travaux",
+      "application_periods": [
+        {
+          "begin": "20270113T220000",
+          "end": "20270114T043000"
+        }
+      ],
+      "messages": [
+        {
+          "text": "Métro 12 : Travaux - Trafic interrompu",
+          "channel": "notification"
+        },
+        {
+          "text": "Trafic interrompu",
+          "channel": "cbiv"
+        },
+        {
+          "text": "<p>Le 13 janvier à partir de 22:00, le trafic sera interrompu sur toute la ligne en raison de travaux.</p>",
+          "channel": "moteur"
+        },
+        {
+          "text": "Métro 12 : Travaux - Trafic interrompu",
+          "channel": "titre"
+        }
+      ]
+    },
+    {
       "id": "d1b3dc7f-0fc4-45c5-b5d0-2ed6fe3381c3",
       "severity": "bloquante",
       "status": "future",
@@ -210,6 +180,36 @@
         {
           "text": "Métro 12 : Travaux - Trafic interrompu",
           "channel": "titre"
+        }
+      ]
+    },
+    {
+      "id": "ddf4a876-9711-4d46-93e9-c6c728e1d1ca",
+      "severity": "bloquante",
+      "status": "future",
+      "cause": "travaux",
+      "application_periods": [
+        {
+          "begin": "20270103T220000",
+          "end": "20270104T043000"
+        }
+      ],
+      "messages": [
+        {
+          "text": "Métro 12 : Travaux - Trafic interrompu",
+          "channel": "titre"
+        },
+        {
+          "text": "Trafic interrompu",
+          "channel": "cbiv"
+        },
+        {
+          "text": "Métro 12 : Travaux - Trafic interrompu",
+          "channel": "notification"
+        },
+        {
+          "text": "<p>Le 3 janvier à partir de 22:00, le trafic sera interrompu sur toute la ligne en raison de travaux.</p>",
+          "channel": "moteur"
         }
       ]
     }
