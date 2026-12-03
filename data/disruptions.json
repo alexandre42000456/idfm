@@ -1,17 +1,17 @@
 {
-  "lastCheck": "2026-12-02T08:13:33.249657Z",
-  "hasNewDisruptions": false,
-  "disruptionCount": 7,
+  "lastCheck": "2026-12-03T10:11:43.638390Z",
+  "hasNewDisruptions": true,
+  "disruptionCount": 9,
   "disruptions": [
     {
-      "id": "125258c2-e8c8-4924-83d0-770cf776b449",
+      "id": "b227b50a-eeef-4534-ba1e-6e2045c2aae0",
       "severity": "bloquante",
       "status": "future",
       "cause": "travaux",
       "application_periods": [
         {
-          "begin": "20270127T220000",
-          "end": "20270128T043000"
+          "begin": "20270113T220000",
+          "end": "20270114T043000"
         }
       ],
       "messages": [
@@ -20,16 +20,46 @@
           "channel": "notification"
         },
         {
-          "text": "<p>Le 27 janvier à partir de 22:00, le trafic sera interrompu sur toute la ligne en raison de travaux.</p>",
-          "channel": "moteur"
-        },
-        {
           "text": "Trafic interrompu",
           "channel": "cbiv"
         },
         {
+          "text": "<p>Le 13 janvier à partir de 22:00, le trafic sera interrompu sur toute la ligne en raison de travaux.</p>",
+          "channel": "moteur"
+        },
+        {
           "text": "Métro 12 : Travaux - Trafic interrompu",
           "channel": "titre"
+        }
+      ]
+    },
+    {
+      "id": "3e52b1ce-4e48-4d02-9d9d-a5f24539ed8f",
+      "severity": "perturbée",
+      "status": "past",
+      "cause": "perturbation",
+      "application_periods": [
+        {
+          "begin": "20261203T100856",
+          "end": "20261203T100956"
+        }
+      ],
+      "messages": [
+        {
+          "text": "Métro 12 : Panne d’aiguillage - Trafic très perturbé",
+          "channel": "titre"
+        },
+        {
+          "text": "<p>Le trafic est très perturbé sur toute la ligne en raison d'une panne d’aiguillage à Mairie d'Aubervilliers .</p>",
+          "channel": "moteur"
+        },
+        {
+          "text": "Métro 12 : Panne d’aiguillage - Trafic très perturbé",
+          "channel": "notification"
+        },
+        {
+          "text": "Trafic très perturbé",
+          "channel": "cbiv"
         }
       ]
     },
@@ -64,14 +94,44 @@
       ]
     },
     {
-      "id": "b227b50a-eeef-4534-ba1e-6e2045c2aae0",
+      "id": "ddf4a876-9711-4d46-93e9-c6c728e1d1ca",
       "severity": "bloquante",
       "status": "future",
       "cause": "travaux",
       "application_periods": [
         {
-          "begin": "20270113T220000",
-          "end": "20270114T043000"
+          "begin": "20270103T220000",
+          "end": "20270104T043000"
+        }
+      ],
+      "messages": [
+        {
+          "text": "Métro 12 : Travaux - Trafic interrompu",
+          "channel": "titre"
+        },
+        {
+          "text": "Trafic interrompu",
+          "channel": "cbiv"
+        },
+        {
+          "text": "Métro 12 : Travaux - Trafic interrompu",
+          "channel": "notification"
+        },
+        {
+          "text": "<p>Le 3 janvier à partir de 22:00, le trafic sera interrompu sur toute la ligne en raison de travaux.</p>",
+          "channel": "moteur"
+        }
+      ]
+    },
+    {
+      "id": "125258c2-e8c8-4924-83d0-770cf776b449",
+      "severity": "bloquante",
+      "status": "future",
+      "cause": "travaux",
+      "application_periods": [
+        {
+          "begin": "20270127T220000",
+          "end": "20270128T043000"
         }
       ],
       "messages": [
@@ -80,12 +140,12 @@
           "channel": "notification"
         },
         {
-          "text": "Trafic interrompu",
-          "channel": "cbiv"
+          "text": "<p>Le 27 janvier à partir de 22:00, le trafic sera interrompu sur toute la ligne en raison de travaux.</p>",
+          "channel": "moteur"
         },
         {
-          "text": "<p>Le 13 janvier à partir de 22:00, le trafic sera interrompu sur toute la ligne en raison de travaux.</p>",
-          "channel": "moteur"
+          "text": "Trafic interrompu",
+          "channel": "cbiv"
         },
         {
           "text": "Métro 12 : Travaux - Trafic interrompu",
@@ -94,20 +154,24 @@
       ]
     },
     {
-      "id": "9a9fa7ff-7b20-4ced-a292-2b5c21f5103c",
+      "id": "d1b3dc7f-0fc4-45c5-b5d0-2ed6fe3381c3",
       "severity": "bloquante",
       "status": "future",
       "cause": "travaux",
       "application_periods": [
         {
-          "begin": "20270110T220000",
-          "end": "20270111T043000"
+          "begin": "20270120T220000",
+          "end": "20270121T043000"
         }
       ],
       "messages": [
         {
           "text": "Métro 12 : Travaux - Trafic interrompu",
-          "channel": "titre"
+          "channel": "notification"
+        },
+        {
+          "text": "<p>Le 20 janvier à partir de 22:00, le trafic sera interrompu sur toute la ligne en raison de travaux.</p>",
+          "channel": "moteur"
         },
         {
           "text": "Trafic interrompu",
@@ -115,11 +179,7 @@
         },
         {
           "text": "Métro 12 : Travaux - Trafic interrompu",
-          "channel": "notification"
-        },
-        {
-          "text": "<p>Le 10 janvier à partir de 22:00, le trafic sera interrompu sur toute la ligne en raison de travaux.</p>",
-          "channel": "moteur"
+          "channel": "titre"
         }
       ]
     },
@@ -154,54 +214,50 @@
       ]
     },
     {
-      "id": "ddf4a876-9711-4d46-93e9-c6c728e1d1ca",
-      "severity": "bloquante",
-      "status": "future",
-      "cause": "travaux",
+      "id": "e2a46f9c-95e8-471b-ad87-615ade126b34",
+      "severity": "perturbée",
+      "status": "past",
+      "cause": "perturbation",
       "application_periods": [
         {
-          "begin": "20270103T220000",
-          "end": "20270104T043000"
+          "begin": "20261203T110433",
+          "end": "20261203T110533"
         }
       ],
       "messages": [
         {
-          "text": "Métro 12 : Travaux - Trafic interrompu",
+          "text": "Métro 12 : Panne d’aiguillage - Trafic perturbé",
           "channel": "titre"
         },
         {
-          "text": "Trafic interrompu",
-          "channel": "cbiv"
+          "text": "<p>Le trafic est perturbé sur toute la ligne en raison d'une panne d’aiguillage à Mairie d'Aubervilliers .</p>",
+          "channel": "moteur"
         },
         {
-          "text": "Métro 12 : Travaux - Trafic interrompu",
+          "text": "Métro 12 : Panne d’aiguillage - Trafic perturbé",
           "channel": "notification"
         },
         {
-          "text": "<p>Le 3 janvier à partir de 22:00, le trafic sera interrompu sur toute la ligne en raison de travaux.</p>",
-          "channel": "moteur"
+          "text": "Trafic perturbé",
+          "channel": "cbiv"
         }
       ]
     },
     {
-      "id": "d1b3dc7f-0fc4-45c5-b5d0-2ed6fe3381c3",
+      "id": "9a9fa7ff-7b20-4ced-a292-2b5c21f5103c",
       "severity": "bloquante",
       "status": "future",
       "cause": "travaux",
       "application_periods": [
         {
-          "begin": "20270120T220000",
-          "end": "20270121T043000"
+          "begin": "20270110T220000",
+          "end": "20270111T043000"
         }
       ],
       "messages": [
         {
           "text": "Métro 12 : Travaux - Trafic interrompu",
-          "channel": "notification"
-        },
-        {
-          "text": "<p>Le 20 janvier à partir de 22:00, le trafic sera interrompu sur toute la ligne en raison de travaux.</p>",
-          "channel": "moteur"
+          "channel": "titre"
         },
         {
           "text": "Trafic interrompu",
@@ -209,7 +265,11 @@
         },
         {
           "text": "Métro 12 : Travaux - Trafic interrompu",
-          "channel": "titre"
+          "channel": "notification"
+        },
+        {
+          "text": "<p>Le 10 janvier à partir de 22:00, le trafic sera interrompu sur toute la ligne en raison de travaux.</p>",
+          "channel": "moteur"
         }
       ]
     }
