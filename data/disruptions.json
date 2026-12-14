@@ -1,17 +1,17 @@
 {
-  "lastCheck": "2026-12-13T09:46:08.375133Z",
-  "hasNewDisruptions": false,
-  "disruptionCount": 7,
+  "lastCheck": "2026-12-14T01:21:26.227226Z",
+  "hasNewDisruptions": true,
+  "disruptionCount": 8,
   "disruptions": [
     {
-      "id": "9a9fa7ff-7b20-4ced-a292-2b5c21f5103c",
+      "id": "649e73ca-e517-49d3-ae6c-624035904fb3",
       "severity": "bloquante",
       "status": "future",
       "cause": "travaux",
       "application_periods": [
         {
-          "begin": "20270110T220000",
-          "end": "20270111T043000"
+          "begin": "20270106T220000",
+          "end": "20270107T043000"
         }
       ],
       "messages": [
@@ -20,28 +20,28 @@
           "channel": "titre"
         },
         {
-          "text": "Trafic interrompu",
-          "channel": "cbiv"
-        },
-        {
           "text": "Métro 12 : Travaux - Trafic interrompu",
           "channel": "notification"
         },
         {
-          "text": "<p>Le 10 janvier à partir de 22:00, le trafic sera interrompu sur toute la ligne en raison de travaux.</p>",
+          "text": "Trafic interrompu",
+          "channel": "cbiv"
+        },
+        {
+          "text": "<p>Le 6 janvier à partir de 22:00, le trafic sera interrompu sur toute la ligne en raison de travaux.</p>",
           "channel": "moteur"
         }
       ]
     },
     {
-      "id": "264a8ee2-23e4-457e-87f5-711c63e9441b",
+      "id": "b227b50a-eeef-4534-ba1e-6e2045c2aae0",
       "severity": "bloquante",
       "status": "future",
       "cause": "travaux",
       "application_periods": [
         {
-          "begin": "20270117T220000",
-          "end": "20270118T043000"
+          "begin": "20270113T220000",
+          "end": "20270114T043000"
         }
       ],
       "messages": [
@@ -54,7 +54,7 @@
           "channel": "cbiv"
         },
         {
-          "text": "<p>Le 17 janvier à partir de 22:00, le trafic sera interrompu sur toute la ligne en raison de travaux.</p>",
+          "text": "<p>Le 13 janvier à partir de 22:00, le trafic sera interrompu sur toute la ligne en raison de travaux.</p>",
           "channel": "moteur"
         },
         {
@@ -90,66 +90,6 @@
         {
           "text": "Métro 12 : Travaux - Trafic interrompu",
           "channel": "titre"
-        }
-      ]
-    },
-    {
-      "id": "b227b50a-eeef-4534-ba1e-6e2045c2aae0",
-      "severity": "bloquante",
-      "status": "future",
-      "cause": "travaux",
-      "application_periods": [
-        {
-          "begin": "20270113T220000",
-          "end": "20270114T043000"
-        }
-      ],
-      "messages": [
-        {
-          "text": "Métro 12 : Travaux - Trafic interrompu",
-          "channel": "notification"
-        },
-        {
-          "text": "Trafic interrompu",
-          "channel": "cbiv"
-        },
-        {
-          "text": "<p>Le 13 janvier à partir de 22:00, le trafic sera interrompu sur toute la ligne en raison de travaux.</p>",
-          "channel": "moteur"
-        },
-        {
-          "text": "Métro 12 : Travaux - Trafic interrompu",
-          "channel": "titre"
-        }
-      ]
-    },
-    {
-      "id": "649e73ca-e517-49d3-ae6c-624035904fb3",
-      "severity": "bloquante",
-      "status": "future",
-      "cause": "travaux",
-      "application_periods": [
-        {
-          "begin": "20270106T220000",
-          "end": "20270107T043000"
-        }
-      ],
-      "messages": [
-        {
-          "text": "Métro 12 : Travaux - Trafic interrompu",
-          "channel": "titre"
-        },
-        {
-          "text": "Métro 12 : Travaux - Trafic interrompu",
-          "channel": "notification"
-        },
-        {
-          "text": "Trafic interrompu",
-          "channel": "cbiv"
-        },
-        {
-          "text": "<p>Le 6 janvier à partir de 22:00, le trafic sera interrompu sur toute la ligne en raison de travaux.</p>",
-          "channel": "moteur"
         }
       ]
     },
@@ -210,6 +150,96 @@
         {
           "text": "<p>Le 3 janvier à partir de 22:00, le trafic sera interrompu sur toute la ligne en raison de travaux.</p>",
           "channel": "moteur"
+        }
+      ]
+    },
+    {
+      "id": "81f9cb2f-5671-49b0-8de4-c381807efd42",
+      "severity": "perturbée",
+      "status": "past",
+      "cause": "perturbation",
+      "application_periods": [
+        {
+          "begin": "20261214T011400",
+          "end": "20261214T011500"
+        }
+      ],
+      "messages": [
+        {
+          "text": "Métro 12 : Ajustement de l'intervalle entre les trains - Trafic perturbé",
+          "channel": "titre"
+        },
+        {
+          "text": "<p>Le trafic est perturbé sur toute la ligne en raison d'un ajustement de l'intervalle entre les trains  .</p>",
+          "channel": "moteur"
+        },
+        {
+          "text": "Métro 12 : Ajustement de l'intervalle entre les trains - Trafic perturbé",
+          "channel": "notification"
+        },
+        {
+          "text": "Trafic perturbé",
+          "channel": "cbiv"
+        }
+      ]
+    },
+    {
+      "id": "9a9fa7ff-7b20-4ced-a292-2b5c21f5103c",
+      "severity": "bloquante",
+      "status": "future",
+      "cause": "travaux",
+      "application_periods": [
+        {
+          "begin": "20270110T220000",
+          "end": "20270111T043000"
+        }
+      ],
+      "messages": [
+        {
+          "text": "Métro 12 : Travaux - Trafic interrompu",
+          "channel": "titre"
+        },
+        {
+          "text": "Trafic interrompu",
+          "channel": "cbiv"
+        },
+        {
+          "text": "Métro 12 : Travaux - Trafic interrompu",
+          "channel": "notification"
+        },
+        {
+          "text": "<p>Le 10 janvier à partir de 22:00, le trafic sera interrompu sur toute la ligne en raison de travaux.</p>",
+          "channel": "moteur"
+        }
+      ]
+    },
+    {
+      "id": "264a8ee2-23e4-457e-87f5-711c63e9441b",
+      "severity": "bloquante",
+      "status": "future",
+      "cause": "travaux",
+      "application_periods": [
+        {
+          "begin": "20270117T220000",
+          "end": "20270118T043000"
+        }
+      ],
+      "messages": [
+        {
+          "text": "Métro 12 : Travaux - Trafic interrompu",
+          "channel": "notification"
+        },
+        {
+          "text": "Trafic interrompu",
+          "channel": "cbiv"
+        },
+        {
+          "text": "<p>Le 17 janvier à partir de 22:00, le trafic sera interrompu sur toute la ligne en raison de travaux.</p>",
+          "channel": "moteur"
+        },
+        {
+          "text": "Métro 12 : Travaux - Trafic interrompu",
+          "channel": "titre"
         }
       ]
     }
