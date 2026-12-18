@@ -1,5 +1,5 @@
 {
-  "lastCheck": "2026-12-18T19:51:06.304858Z",
+  "lastCheck": "2026-12-18T23:09:03.123697Z",
   "hasNewDisruptions": true,
   "disruptionCount": 8,
   "disruptions": [
@@ -34,14 +34,14 @@
       ]
     },
     {
-      "id": "37b5a5a3-aca2-434b-a9ff-a57334aeb4f6",
+      "id": "05f16f07-5a6f-49cf-98d3-826cfcf3db41",
       "severity": "perturbée",
-      "status": "past",
+      "status": "active",
       "cause": "perturbation",
       "application_periods": [
         {
-          "begin": "20261218T204309",
-          "end": "20261218T204409"
+          "begin": "20261218T234417",
+          "end": "20261219T043000"
         }
       ],
       "messages": [
